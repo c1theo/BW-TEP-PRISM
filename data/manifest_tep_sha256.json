@@ -1,0 +1,376 @@
+{
+  "benchmark": "Official Tennessee Eastman Process (TEP) Chemical Plant Fault Detection & Diagnosis Suite",
+  "source_mirror": "https://github.com/camaramm/tennessee-eastman-profBraatz",
+  "reference": "Downs & Vogel (1993); Chiang, Russell & Braatz (2001) MIT",
+  "n_variables": 52,
+  "n_classes": 21,
+  "n_faults": 20,
+  "subtle_faults": [
+    3,
+    9,
+    15
+  ],
+  "detectable_faults": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "test_fault_injection_index": 160,
+  "files": {
+    "d00.dat": {
+      "class_id": 0,
+      "split": "train",
+      "n_samples": 500,
+      "n_vars": 52,
+      "bytes": 416101,
+      "sha256": "b779212cc9334804c2dd30b30071d730efe84b47358cd4fbfde1179767e466af"
+    },
+    "d00_te.dat": {
+      "class_id": 0,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "6800b1398c7fef7b849fd045cdc323dbe64bbcd932b3ff4636d6ceb32aadef56"
+    },
+    "d01.dat": {
+      "class_id": 1,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "c6d009f872f34a871bccee9deb496e96b0916884861f1397cf08df0231be69b5"
+    },
+    "d01_te.dat": {
+      "class_id": 1,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "f0c8170a8366cd71cff350f0f1da179fbc17dbfe32d6129e525d660da13e91ff"
+    },
+    "d02.dat": {
+      "class_id": 2,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "81be2240851031b10104ba134b87d8b0743567faa31be3b5caf1f86f42b035bf"
+    },
+    "d02_te.dat": {
+      "class_id": 2,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "68291643c8d2d2c7945b1eb5e8728ea3db3843192282229785b2b6c6f0064597"
+    },
+    "d03.dat": {
+      "class_id": 3,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "3dc8daedf643829aa5f74ad32cc20dece040ac746a5dbbfe707f2e50e65d78fb"
+    },
+    "d03_te.dat": {
+      "class_id": 3,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "28f67e98ec1791ac0c08d6bdfb24a58b349d38bd64324a06dc345898a2805ddf"
+    },
+    "d04.dat": {
+      "class_id": 4,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "727b61ddddb37aeb6878fd7fbc4ddf34b6f77cde448108fabcc779f9d076026f"
+    },
+    "d04_te.dat": {
+      "class_id": 4,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "008f82b9c303dfb3a2cfb5d20ffd95bae25486f05610f55ccd4b82a434c346e0"
+    },
+    "d05.dat": {
+      "class_id": 5,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "93fa6f11ac03c6228bfe4031a21ba9b52335aa2debe6b1327cd748c4b1833100"
+    },
+    "d05_te.dat": {
+      "class_id": 5,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "290b0e3fa81305b550856f59708ddb15d8e937e70db932dc961575429e18c241"
+    },
+    "d06.dat": {
+      "class_id": 6,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "b69c8506be49bebabce535cdf8e32f248c7cc330da17e3835629f463265dd39e"
+    },
+    "d06_te.dat": {
+      "class_id": 6,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "7173fd1a8b9449e31aba5e8e19234034118dba1c99327ca4d32e5605a3bc8bd1"
+    },
+    "d07.dat": {
+      "class_id": 7,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "ad55de3e83c48df8541a6da6c985a063508f3c8bc515bf2036d5a64f62ac7e9c"
+    },
+    "d07_te.dat": {
+      "class_id": 7,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "46e3e35302566d98dbc3b1efa39341cbf229d44614c4b7910f14a0089e29f053"
+    },
+    "d08.dat": {
+      "class_id": 8,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "82b341b0f25216181793744ed49010f450048910f873116bef25fc4aa02aa8c0"
+    },
+    "d08_te.dat": {
+      "class_id": 8,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "53249089164260cfacb99fd61eb481d34812d7fa95f3ff3b3786901b55eb53ee"
+    },
+    "d09.dat": {
+      "class_id": 9,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "e6e8aadef14ab284a8fc8d9fc52bd7d08add74757249051da1b52b78fa4b6804"
+    },
+    "d09_te.dat": {
+      "class_id": 9,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "5fed046cbbcbca67da5c56c0c1a9a82a6bcb328031f8c995835cd60535c435e7"
+    },
+    "d10.dat": {
+      "class_id": 10,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "1b9f1a6e3d598ef9bf6b4bfbfeb8e80ae8ad5255cd9bb06e2d8b5cf232fd0121"
+    },
+    "d10_te.dat": {
+      "class_id": 10,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "14dca2980fc80993b27916808b7ddc41f5e18332934c33ac55b19548ababc269"
+    },
+    "d11.dat": {
+      "class_id": 11,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "6ecf9f7149169c4bc93efe5fa1b6adb92003cef2259137fb46a3a260ef34d4d1"
+    },
+    "d11_te.dat": {
+      "class_id": 11,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "d8459fa1e5294b641c0e4b21c67843ffdb5c28615f5521a36595cc9f175ddba0"
+    },
+    "d12.dat": {
+      "class_id": 12,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "140e2a1b4349a9bad16fb37b9c492ec38896d9eabf0bfd6bf0dfb7adf72873cf"
+    },
+    "d12_te.dat": {
+      "class_id": 12,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "c6710fbd3bdf6b2969a81e9cf6f00f79a356fcbf70e5af548dfcee98fa7ace05"
+    },
+    "d13.dat": {
+      "class_id": 13,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "03d0b6f4b918982d7899e1038eb4a6952baf7848032054726961269bbc0fed3f"
+    },
+    "d13_te.dat": {
+      "class_id": 13,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "0f36c68d92d01032435d973f7d1428a89b134261d5bc839bbbd5cbbfbd3ef55b"
+    },
+    "d14.dat": {
+      "class_id": 14,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "1e7029b78d6be144e28c0037f8fbfc04efaae9f27e0d93dd1216183b635edd48"
+    },
+    "d14_te.dat": {
+      "class_id": 14,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "7f46c12327548516bdc1fde4c3d675701e8995b54465b5987a0be41b59b175ad"
+    },
+    "d15.dat": {
+      "class_id": 15,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "3bd4e020c74706ee7d641f203508a77fffb4a776db1b1ca86bedc2b129a96dae"
+    },
+    "d15_te.dat": {
+      "class_id": 15,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "e0826fc69e3548135da4f8edd5d420afaa6b3ecf824fae1b600869e8f043a728"
+    },
+    "d16.dat": {
+      "class_id": 16,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "a647d372ede0cd6d5b4ebd60e9f6c1683c1c7de9ffc430a74a0fcb60cfadbc8c"
+    },
+    "d16_te.dat": {
+      "class_id": 16,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "482e9e7e21be6f097f5f6e0bbf0f0c6125930f51440d0edf0772df6b8d04e1f3"
+    },
+    "d17.dat": {
+      "class_id": 17,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "1ce2a8cec33845b04810341b2bbd855ad7360ad2be3da7257975f4cdf464c658"
+    },
+    "d17_te.dat": {
+      "class_id": 17,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "1b7574eff297705c1d9f596430bd137f53bd9307d6b0eee93c9f9a58df0ecb31"
+    },
+    "d18.dat": {
+      "class_id": 18,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "48e55086a069fb00a9bf3a592aab1d4feb7903cddc7fb6d9ea883aa5e2369a60"
+    },
+    "d18_te.dat": {
+      "class_id": 18,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "9b2066e683dc1ad110e280d25802d3e85d6928b54592f58c367e1c8334d0b6e9"
+    },
+    "d19.dat": {
+      "class_id": 19,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "158c4b545cb07bc142b959193148a6be878ae287a3862d8a5acd61eb842c75cb"
+    },
+    "d19_te.dat": {
+      "class_id": 19,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "59ef8ec92c4d11452c3b9123ceaf33109085109176d2af53135204b453e664f5"
+    },
+    "d20.dat": {
+      "class_id": 20,
+      "split": "train",
+      "n_samples": 480,
+      "n_vars": 52,
+      "bytes": 400320,
+      "sha256": "e9eee36fbd32a5dc6e9e6052614e5328b0842b303ede04b24ece2d5aca8641f0"
+    },
+    "d20_te.dat": {
+      "class_id": 20,
+      "split": "test",
+      "n_samples": 960,
+      "n_vars": 52,
+      "bytes": 800640,
+      "sha256": "60e1410740517a5018b79f8ae36fdab6fe6df4e9664b9f1fa0751372cdf1eb86"
+    }
+  },
+  "cache_file": {
+    "name": "tep_42files_52vars.npz",
+    "bytes": 4091213,
+    "sha256": "fb164b16a943d61ab4cf39fb480f073bd046f6082302c821b01c32257c656dc8"
+  }
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+raw_tep/
+data/tep_42files_52vars.npz

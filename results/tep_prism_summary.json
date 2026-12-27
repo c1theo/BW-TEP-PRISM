@@ -1,0 +1,1921 @@
+{
+  "benchmark": "Official Tennessee Eastman Process (TEP) Chemical Plant Fault Detection & 21-Class Diagnosis Suite",
+  "protocol": {
+    "n_files": 42,
+    "n_variables": 52,
+    "n_classes": 21,
+    "n_faults": 20,
+    "detectable_faults": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "subtle_faults": [
+      3,
+      9,
+      15
+    ],
+    "fault_inject_idx": 160,
+    "n_locked_normal_test_far": 4160,
+    "n_locked_postfault_test": 16000,
+    "n_locked_diag_test": 16960,
+    "device": "cuda",
+    "runtime_seconds": 1177.6519849300385
+  },
+  "task_a_detection": {
+    "pca_t2": {
+      "display": "PCA-T2 (Hotelling)",
+      "threshold": 49.22150073101015,
+      "far_all4160": 0.011538461538461539,
+      "far_d00_te": 0.020833333333333332,
+      "fdr_all20": 0.586625,
+      "fdr_det17": 0.6844117647058824,
+      "fdr_subtle3": 0.0325,
+      "add_all20": 144.25,
+      "add_det17": 83.17647058823529,
+      "auroc_all20": 0.8448345377604168,
+      "auroc_det17": 0.8941713388480392,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.995,
+          "add_samples": 4.0,
+          "auroc": 0.99832421875,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.98125,
+          "add_samples": 15.0,
+          "auroc": 0.9931184895833333,
+          "pre_far": 0.00625
+        },
+        "IDV(3)": {
+          "fdr": 0.02,
+          "add_samples": 800.0,
+          "auroc": 0.5762526041666667,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 0.3125,
+          "add_samples": 74.0,
+          "auroc": 0.87809765625,
+          "pre_far": 0.00625
+        },
+        "IDV(5)": {
+          "fdr": 0.2625,
+          "add_samples": 0.0,
+          "auroc": 0.6737018229166667,
+          "pre_far": 0.00625
+        },
+        "IDV(6)": {
+          "fdr": 0.99125,
+          "add_samples": 8.0,
+          "auroc": 0.9967786458333333,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.975,
+          "add_samples": 22.0,
+          "auroc": 0.99059765625,
+          "pre_far": 0.0125
+        },
+        "IDV(9)": {
+          "fdr": 0.02875,
+          "add_samples": 6.0,
+          "auroc": 0.5688072916666667,
+          "pre_far": 0.05
+        },
+        "IDV(10)": {
+          "fdr": 0.4125,
+          "add_samples": 39.0,
+          "auroc": 0.7915625000000001,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.46,
+          "add_samples": 5.0,
+          "auroc": 0.8361406250000001,
+          "pre_far": 0.0125
+        },
+        "IDV(12)": {
+          "fdr": 0.9875,
+          "add_samples": 2.0,
+          "auroc": 0.9976588541666667,
+          "pre_far": 0.00625
+        },
+        "IDV(13)": {
+          "fdr": 0.9475,
+          "add_samples": 44.0,
+          "auroc": 0.9787083333333333,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.98875,
+          "add_samples": 0.0,
+          "auroc": 0.9995664062499999,
+          "pre_far": 0.00625
+        },
+        "IDV(15)": {
+          "fdr": 0.04875,
+          "add_samples": 665.0,
+          "auroc": 0.5507180989583333,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.23,
+          "add_samples": 196.0,
+          "auroc": 0.7481119791666667,
+          "pre_far": 0.0625
+        },
+        "IDV(17)": {
+          "fdr": 0.78125,
+          "add_samples": 28.0,
+          "auroc": 0.9273437500000001,
+          "pre_far": 0.00625
+        },
+        "IDV(18)": {
+          "fdr": 0.89,
+          "add_samples": 91.0,
+          "auroc": 0.9504518229166666,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.0525,
+          "add_samples": 800.0,
+          "auroc": 0.6387981770833333,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.3675,
+          "add_samples": 86.0,
+          "auroc": 0.8019518229166667,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "pca_spe": {
+      "display": "PCA-SPE (Q-Stat)",
+      "threshold": 40.184454335029464,
+      "far_all4160": 0.0002403846153846154,
+      "far_d00_te": 0.0010416666666666667,
+      "fdr_all20": 0.5549999999999999,
+      "fdr_det17": 0.6528676470588235,
+      "fdr_subtle3": 0.0004166666666666667,
+      "add_all20": 195.15,
+      "add_det17": 88.41176470588235,
+      "auroc_all20": 0.8624377604166668,
+      "auroc_det17": 0.9242501531862746,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.99625,
+          "add_samples": 3.0,
+          "auroc": 0.9995833333333334,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.985,
+          "add_samples": 12.0,
+          "auroc": 0.99572265625,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.5221627604166666,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 0.58625,
+          "add_samples": 7.0,
+          "auroc": 0.9988502604166667,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.1575,
+          "add_samples": 9.0,
+          "auroc": 0.6951067708333334,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 0.9775,
+          "add_samples": 0.0,
+          "auroc": 0.9999765625,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.94,
+          "add_samples": 21.0,
+          "auroc": 0.9896731770833334,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5057669270833334,
+          "pre_far": 0.0
+        },
+        "IDV(10)": {
+          "fdr": 0.0825,
+          "add_samples": 120.0,
+          "auroc": 0.8347356770833334,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.375,
+          "add_samples": 24.0,
+          "auroc": 0.8963958333333333,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.85875,
+          "add_samples": 24.0,
+          "auroc": 0.9928151041666666,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.93625,
+          "add_samples": 42.0,
+          "auroc": 0.9735729166666667,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.99875,
+          "add_samples": 1.0,
+          "auroc": 0.9999427083333334,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5085729166666667,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.06625,
+          "add_samples": 246.0,
+          "auroc": 0.8042864583333333,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.86,
+          "add_samples": 24.0,
+          "auroc": 0.9827122395833333,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.895,
+          "add_samples": 84.0,
+          "auroc": 0.9598776041666668,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.005,
+          "add_samples": 800.0,
+          "auroc": 0.7503776041666667,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.37875,
+          "add_samples": 86.0,
+          "auroc": 0.8386236979166666,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "dpca_comb": {
+      "display": "DPCA-Combined",
+      "threshold": 4.36893065223161,
+      "far_all4160": 0.0002403846153846154,
+      "far_d00_te": 0.0010416666666666667,
+      "fdr_all20": 0.6400625000000001,
+      "fdr_det17": 0.7528676470588236,
+      "fdr_subtle3": 0.0008333333333333334,
+      "add_all20": 155.35,
+      "add_det17": 41.588235294117645,
+      "auroc_all20": 0.8891542968750002,
+      "auroc_det17": 0.9482804840686273,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.995,
+          "add_samples": 4.0,
+          "auroc": 0.998890625,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.98375,
+          "add_samples": 13.0,
+          "auroc": 0.9949205729166668,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.56728125,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.24,
+          "add_samples": 1.0,
+          "auroc": 0.7446236979166667,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.97375,
+          "add_samples": 21.0,
+          "auroc": 0.9908072916666667,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.5588619791666667,
+          "pre_far": 0.0
+        },
+        "IDV(10)": {
+          "fdr": 0.3475,
+          "add_samples": 49.0,
+          "auroc": 0.8670052083333333,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.7525,
+          "add_samples": 6.0,
+          "auroc": 0.9604283854166666,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.99,
+          "add_samples": 2.0,
+          "auroc": 0.9988710937499999,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.95125,
+          "add_samples": 38.0,
+          "auroc": 0.9749322916666667,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.99875,
+          "add_samples": 1.0,
+          "auroc": 0.9999973958333334,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.5361744791666666,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.22,
+          "add_samples": 197.0,
+          "auroc": 0.8659934895833332,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.925,
+          "add_samples": 24.0,
+          "auroc": 0.9823033854166667,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.895,
+          "add_samples": 84.0,
+          "auroc": 0.96296875,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.0625,
+          "add_samples": 184.0,
+          "auroc": 0.8959947916666666,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.46375,
+          "add_samples": 83.0,
+          "auroc": 0.8830312500000002,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "cva_comb": {
+      "display": "CVA-T2/Q (Larimore)",
+      "threshold": 4.684382703462074,
+      "far_all4160": 0.0004807692307692308,
+      "far_d00_te": 0.0,
+      "fdr_all20": 0.677,
+      "fdr_det17": 0.7953676470588236,
+      "fdr_subtle3": 0.006250000000000001,
+      "add_all20": 139.55,
+      "add_det17": 23.0,
+      "auroc_all20": 0.9065673177083335,
+      "auroc_det17": 0.9670173100490196,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.9975,
+          "add_samples": 2.0,
+          "auroc": 0.9992330729166666,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.985,
+          "add_samples": 12.0,
+          "auroc": 0.9956093750000001,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5871015625,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.2575,
+          "add_samples": 1.0,
+          "auroc": 0.9040924479166667,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.97625,
+          "add_samples": 19.0,
+          "auroc": 0.9921106770833333,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.56705859375,
+          "pre_far": 0.0125
+        },
+        "IDV(10)": {
+          "fdr": 0.62,
+          "add_samples": 33.0,
+          "auroc": 0.9183138020833334,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.725,
+          "add_samples": 6.0,
+          "auroc": 0.9532135416666667,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.9925,
+          "add_samples": 2.0,
+          "auroc": 0.99916015625,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.9525,
+          "add_samples": 38.0,
+          "auroc": 0.9776536458333334,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.99875,
+          "add_samples": 1.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.0175,
+          "add_samples": 800.0,
+          "auroc": 0.5378919270833333,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.5325,
+          "add_samples": 14.0,
+          "auroc": 0.9363125,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.9525,
+          "add_samples": 22.0,
+          "auroc": 0.9857018229166666,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.9,
+          "add_samples": 80.0,
+          "auroc": 0.9636549479166667,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.08,
+          "add_samples": 80.0,
+          "auroc": 0.9159153645833333,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.55125,
+          "add_samples": 81.0,
+          "auroc": 0.8983229166666666,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "lgb_static": {
+      "display": "LightGBM-Static",
+      "threshold": 5.785565926731875,
+      "far_all4160": 0.0019230769230769232,
+      "far_d00_te": 0.003125,
+      "fdr_all20": 0.428875,
+      "fdr_det17": 0.5036764705882353,
+      "fdr_subtle3": 0.005,
+      "add_all20": 230.1,
+      "add_det17": 129.52941176470588,
+      "auroc_all20": 0.8542186197916669,
+      "auroc_det17": 0.9104157475490195,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.9825,
+          "add_samples": 14.0,
+          "auroc": 0.9949205729166667,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.96,
+          "add_samples": 30.0,
+          "auroc": 0.9739375,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5672682291666666,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 0.39375,
+          "add_samples": 1.0,
+          "auroc": 0.9616041666666666,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.44375,
+          "add_samples": 36.0,
+          "auroc": 0.9548463541666667,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 0.98,
+          "add_samples": 15.0,
+          "auroc": 0.9974414062499999,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 0.80125,
+          "add_samples": 4.0,
+          "auroc": 0.9916354166666667,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.50125,
+          "add_samples": 31.0,
+          "auroc": 0.9590820312500001,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.5245963541666667,
+          "pre_far": 0.0125
+        },
+        "IDV(10)": {
+          "fdr": 0.0475,
+          "add_samples": 661.0,
+          "auroc": 0.7539817708333334,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.145,
+          "add_samples": 5.0,
+          "auroc": 0.8292786458333333,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.57,
+          "add_samples": 24.0,
+          "auroc": 0.97164453125,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.2825,
+          "add_samples": 195.0,
+          "auroc": 0.8855221354166667,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.735,
+          "add_samples": 10.0,
+          "auroc": 0.9871119791666667,
+          "pre_far": 0.00625
+        },
+        "IDV(15)": {
+          "fdr": 0.01375,
+          "add_samples": 800.0,
+          "auroc": 0.5154401041666667,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.13125,
+          "add_samples": 120.0,
+          "auroc": 0.83213671875,
+          "pre_far": 0.0125
+        },
+        "IDV(17)": {
+          "fdr": 0.49125,
+          "add_samples": 30.0,
+          "auroc": 0.9317018229166666,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.83125,
+          "add_samples": 100.0,
+          "auroc": 0.9299960937499999,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.05625,
+          "add_samples": 800.0,
+          "auroc": 0.7144166666666667,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.21,
+          "add_samples": 126.0,
+          "auroc": 0.8078098958333333,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "cb_static": {
+      "display": "CatBoost-Static",
+      "threshold": 3.3767642701325884,
+      "far_all4160": 0.0007211538461538462,
+      "far_d00_te": 0.0020833333333333333,
+      "fdr_all20": 0.5970000000000001,
+      "fdr_det17": 0.7002205882352941,
+      "fdr_subtle3": 0.012083333333333333,
+      "add_all20": 71.8,
+      "add_det17": 45.529411764705884,
+      "auroc_all20": 0.8799461914062501,
+      "auroc_det17": 0.9317469362745099,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.9925,
+          "add_samples": 6.0,
+          "auroc": 0.9978125000000001,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.96375,
+          "add_samples": 28.0,
+          "auroc": 0.9865781249999999,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.015,
+          "add_samples": 83.0,
+          "auroc": 0.6210585937499999,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 0.98625,
+          "add_samples": 0.0,
+          "auroc": 0.9975468749999999,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.3,
+          "add_samples": 1.0,
+          "auroc": 0.8447252604166666,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 0.99375,
+          "add_samples": 5.0,
+          "auroc": 0.9981354166666667,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 0.995,
+          "add_samples": 0.0,
+          "auroc": 0.9999856770833333,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.84625,
+          "add_samples": 40.0,
+          "auroc": 0.9865078125,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.00625,
+          "add_samples": 4.0,
+          "auroc": 0.5755638020833334,
+          "pre_far": 0.0
+        },
+        "IDV(10)": {
+          "fdr": 0.25625,
+          "add_samples": 74.0,
+          "auroc": 0.8026080729166667,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.52125,
+          "add_samples": 5.0,
+          "auroc": 0.8956861979166667,
+          "pre_far": 0.00625
+        },
+        "IDV(12)": {
+          "fdr": 0.93875,
+          "add_samples": 7.0,
+          "auroc": 0.9931588541666667,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.73875,
+          "add_samples": 101.0,
+          "auroc": 0.9479908854166668,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.95375,
+          "add_samples": 1.0,
+          "auroc": 0.9955950520833332,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.015,
+          "add_samples": 575.0,
+          "auroc": 0.562603515625,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.23125,
+          "add_samples": 119.0,
+          "auroc": 0.8547473958333333,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.76375,
+          "add_samples": 27.0,
+          "auroc": 0.9727226562499999,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.875,
+          "add_samples": 98.0,
+          "auroc": 0.9479986979166666,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.08125,
+          "add_samples": 184.0,
+          "auroc": 0.7603489583333334,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.46625,
+          "add_samples": 78.0,
+          "auroc": 0.8575494791666667,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "causal_tcn_se": {
+      "display": "Causal-TCN-SE",
+      "threshold": 8.479705248057096,
+      "far_all4160": 0.0004807692307692308,
+      "far_d00_te": 0.0,
+      "fdr_all20": 0.1771875,
+      "fdr_det17": 0.2076470588235294,
+      "fdr_subtle3": 0.004583333333333333,
+      "add_all20": 434.2,
+      "add_det17": 378.8235294117647,
+      "auroc_all20": 0.8107136718750001,
+      "auroc_det17": 0.8632801776960785,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.9126054687500001,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.9541263020833334,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5386132812500001,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.9557708333333333,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.48116796875,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 0.0925,
+          "add_samples": 81.0,
+          "auroc": 0.9788997395833334,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.9092096354166667,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.03375,
+          "add_samples": 458.0,
+          "auroc": 0.6932532552083335,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.528296875,
+          "pre_far": 0.0125
+        },
+        "IDV(10)": {
+          "fdr": 0.08,
+          "add_samples": 115.0,
+          "auroc": 0.827703125,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.0375,
+          "add_samples": 561.0,
+          "auroc": 0.8529778645833332,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.27375,
+          "add_samples": 52.0,
+          "auroc": 0.8685182291666668,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.04375,
+          "add_samples": 752.0,
+          "auroc": 0.5571236979166667,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.46375,
+          "add_samples": 134.0,
+          "auroc": 0.99051171875,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.0125,
+          "add_samples": 644.0,
+          "auroc": 0.4716002604166667,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.07125,
+          "add_samples": 41.0,
+          "auroc": 0.838779296875,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.7975,
+          "add_samples": 42.0,
+          "auroc": 0.9809739583333332,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.015,
+          "add_samples": 95.0,
+          "auroc": 0.9410208333333334,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.905,
+          "add_samples": 21.0,
+          "auroc": 0.997609375,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.71625,
+          "add_samples": 88.0,
+          "auroc": 0.9355117187499999,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "abl_no_causal_ewma": {
+      "display": "Ablation (No-CausalEWMA)",
+      "threshold": 3.560054190431831,
+      "far_all4160": 0.0,
+      "far_d00_te": 0.0,
+      "fdr_all20": 0.6446875,
+      "fdr_det17": 0.7584558823529413,
+      "fdr_subtle3": 0.0,
+      "add_all20": 168.55,
+      "add_det17": 57.11764705882353,
+      "auroc_all20": 0.8973902994791667,
+      "auroc_det17": 0.9590301776960786,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.99625,
+          "add_samples": 3.0,
+          "auroc": 0.9994192708333334,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.985,
+          "add_samples": 12.0,
+          "auroc": 0.9958424479166667,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5677252604166666,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.2375,
+          "add_samples": 1.0,
+          "auroc": 0.8332044270833334,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.975,
+          "add_samples": 20.0,
+          "auroc": 0.9912864583333334,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5481861979166666,
+          "pre_far": 0.0
+        },
+        "IDV(10)": {
+          "fdr": 0.4075,
+          "add_samples": 48.0,
+          "auroc": 0.90141015625,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.665,
+          "add_samples": 6.0,
+          "auroc": 0.9536940104166667,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.98875,
+          "add_samples": 2.0,
+          "auroc": 0.9987460937500001,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.9525,
+          "add_samples": 38.0,
+          "auroc": 0.9753125,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.99875,
+          "add_samples": 1.0,
+          "auroc": 0.99999609375,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.5283815104166667,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.36125,
+          "add_samples": 35.0,
+          "auroc": 0.9109270833333334,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.93,
+          "add_samples": 23.0,
+          "auroc": 0.9852278645833333,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.89625,
+          "add_samples": 84.0,
+          "auroc": 0.9638346354166667,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.0175,
+          "add_samples": 616.0,
+          "auroc": 0.9023411458333332,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.4825,
+          "add_samples": 82.0,
+          "auroc": 0.8922708333333333,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "abl_no_cva": {
+      "display": "Ablation (No-CVA)",
+      "threshold": 2.3947818038047344,
+      "far_all4160": 0.04519230769230769,
+      "far_d00_te": 0.09583333333333334,
+      "fdr_all20": 0.8134375,
+      "fdr_det17": 0.9282352941176472,
+      "fdr_subtle3": 0.16291666666666668,
+      "add_all20": 43.6,
+      "add_det17": 14.882352941176471,
+      "auroc_all20": 0.9179802083333334,
+      "auroc_det17": 0.972523743872549,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.99625,
+          "add_samples": 3.0,
+          "auroc": 0.99895703125,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.98625,
+          "add_samples": 11.0,
+          "auroc": 0.9936588541666667,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.12,
+          "add_samples": 42.0,
+          "auroc": 0.660765625,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 0.99875,
+          "add_samples": 2.0,
+          "auroc": 0.9994596354166666,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.50375,
+          "add_samples": 0.0,
+          "auroc": 0.8323072916666666,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 0.9997682291666666,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.97875,
+          "add_samples": 17.0,
+          "auroc": 0.9895911458333333,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.0875,
+          "add_samples": 2.0,
+          "auroc": 0.6406015624999999,
+          "pre_far": 0.25625
+        },
+        "IDV(10)": {
+          "fdr": 0.84625,
+          "add_samples": 21.0,
+          "auroc": 0.9455260416666667,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.9925,
+          "add_samples": 6.0,
+          "auroc": 0.9959622395833333,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.9975,
+          "add_samples": 2.0,
+          "auroc": 0.9990677083333335,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.95375,
+          "add_samples": 37.0,
+          "auroc": 0.9701835937500001,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 0.99990234375,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.28125,
+          "add_samples": 575.0,
+          "auroc": 0.5253333333333333,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.88625,
+          "add_samples": 0.0,
+          "auroc": 0.97054296875,
+          "pre_far": 0.34375
+        },
+        "IDV(17)": {
+          "fdr": 0.97,
+          "add_samples": 24.0,
+          "auroc": 0.9826328124999999,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.905,
+          "add_samples": 17.0,
+          "auroc": 0.9720065104166667,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.86625,
+          "add_samples": 32.0,
+          "auroc": 0.9600625,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.89875,
+          "add_samples": 81.0,
+          "auroc": 0.9232747395833334,
+          "pre_far": 0.0
+        }
+      }
+    },
+    "bw_tep_prism": {
+      "display": "BW-TEP-PRISM",
+      "threshold": 3.026046061867056,
+      "far_all4160": 0.009134615384615385,
+      "far_d00_te": 0.01875,
+      "fdr_all20": 0.81225,
+      "fdr_det17": 0.9445588235294118,
+      "fdr_subtle3": 0.0625,
+      "add_all20": 125.85,
+      "add_det17": 19.941176470588236,
+      "auroc_all20": 0.92810703125,
+      "auroc_det17": 0.9853583026960786,
+      "per_fault": {
+        "IDV(1)": {
+          "fdr": 0.99625,
+          "add_samples": 3.0,
+          "auroc": 0.9987825520833333,
+          "pre_far": 0.0
+        },
+        "IDV(2)": {
+          "fdr": 0.985,
+          "add_samples": 12.0,
+          "auroc": 0.9937226562500001,
+          "pre_far": 0.0
+        },
+        "IDV(3)": {
+          "fdr": 0.0,
+          "add_samples": 800.0,
+          "auroc": 0.6633125000000001,
+          "pre_far": 0.0
+        },
+        "IDV(4)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(5)": {
+          "fdr": 0.585,
+          "add_samples": 1.0,
+          "auroc": 0.9533880208333334,
+          "pre_far": 0.0
+        },
+        "IDV(6)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(7)": {
+          "fdr": 1.0,
+          "add_samples": 0.0,
+          "auroc": 1.0,
+          "pre_far": 0.0
+        },
+        "IDV(8)": {
+          "fdr": 0.975,
+          "add_samples": 20.0,
+          "auroc": 0.9876041666666666,
+          "pre_far": 0.0
+        },
+        "IDV(9)": {
+          "fdr": 0.00125,
+          "add_samples": 800.0,
+          "auroc": 0.6345768229166666,
+          "pre_far": 0.125
+        },
+        "IDV(10)": {
+          "fdr": 0.89,
+          "add_samples": 28.0,
+          "auroc": 0.97850390625,
+          "pre_far": 0.0
+        },
+        "IDV(11)": {
+          "fdr": 0.9925,
+          "add_samples": 6.0,
+          "auroc": 0.9967434895833334,
+          "pre_far": 0.0
+        },
+        "IDV(12)": {
+          "fdr": 0.9975,
+          "add_samples": 2.0,
+          "auroc": 0.9992005208333333,
+          "pre_far": 0.0
+        },
+        "IDV(13)": {
+          "fdr": 0.9525,
+          "add_samples": 38.0,
+          "auroc": 0.9667161458333335,
+          "pre_far": 0.0
+        },
+        "IDV(14)": {
+          "fdr": 0.99875,
+          "add_samples": 1.0,
+          "auroc": 0.99996484375,
+          "pre_far": 0.0
+        },
+        "IDV(15)": {
+          "fdr": 0.18625,
+          "add_samples": 578.0,
+          "auroc": 0.51316015625,
+          "pre_far": 0.0
+        },
+        "IDV(16)": {
+          "fdr": 0.95125,
+          "add_samples": 15.0,
+          "auroc": 0.9934453125,
+          "pre_far": 0.0
+        },
+        "IDV(17)": {
+          "fdr": 0.97125,
+          "add_samples": 23.0,
+          "auroc": 0.9855911458333334,
+          "pre_far": 0.0
+        },
+        "IDV(18)": {
+          "fdr": 0.9,
+          "add_samples": 80.0,
+          "auroc": 0.9759557291666667,
+          "pre_far": 0.0
+        },
+        "IDV(19)": {
+          "fdr": 0.965,
+          "add_samples": 28.0,
+          "auroc": 0.9935481770833333,
+          "pre_far": 0.0
+        },
+        "IDV(20)": {
+          "fdr": 0.8975,
+          "add_samples": 82.0,
+          "auroc": 0.9279244791666666,
+          "pre_far": 0.0
+        }
+      }
+    }
+  },
+  "task_b_diagnosis": {
+    "lgb_static": {
+      "display": "LightGBM-Static",
+      "acc_all21": 0.6647405660377359,
+      "macro_f1_all21": 0.6673326760408391,
+      "acc_det18": 0.7405906593406594,
+      "macro_f1_det18": 0.7630758974186334,
+      "per_class_acc": {
+        "Normal": 0.16770833333333332,
+        "IDV(1)": 0.98375,
+        "IDV(2)": 0.97375,
+        "IDV(3)": 0.245,
+        "IDV(4)": 0.955,
+        "IDV(5)": 0.98625,
+        "IDV(6)": 0.9975,
+        "IDV(7)": 0.9975,
+        "IDV(8)": 0.6175,
+        "IDV(9)": 0.16625,
+        "IDV(10)": 0.48625,
+        "IDV(11)": 0.7125,
+        "IDV(12)": 0.78875,
+        "IDV(13)": 0.1775,
+        "IDV(14)": 0.93875,
+        "IDV(15)": 0.2025,
+        "IDV(16)": 0.49125,
+        "IDV(17)": 0.86625,
+        "IDV(18)": 0.86375,
+        "IDV(19)": 0.795,
+        "IDV(20)": 0.64625
+      }
+    },
+    "cb_static": {
+      "display": "CatBoost-Static",
+      "acc_all21": 0.6114386792452831,
+      "macro_f1_all21": 0.6171778009868378,
+      "acc_det18": 0.6833791208791209,
+      "macro_f1_det18": 0.7090752393723948,
+      "per_class_acc": {
+        "Normal": 0.178125,
+        "IDV(1)": 0.98,
+        "IDV(2)": 0.965,
+        "IDV(3)": 0.11875,
+        "IDV(4)": 0.98625,
+        "IDV(5)": 0.75125,
+        "IDV(6)": 0.9825,
+        "IDV(7)": 0.9975,
+        "IDV(8)": 0.55,
+        "IDV(9)": 0.2275,
+        "IDV(10)": 0.36625,
+        "IDV(11)": 0.6125,
+        "IDV(12)": 0.665,
+        "IDV(13)": 0.14375,
+        "IDV(14)": 0.87,
+        "IDV(15)": 0.17875,
+        "IDV(16)": 0.455,
+        "IDV(17)": 0.8925,
+        "IDV(18)": 0.8325,
+        "IDV(19)": 0.5425,
+        "IDV(20)": 0.63125
+      }
+    },
+    "causal_tcn_se": {
+      "display": "Causal-TCN-SE",
+      "acc_all21": 0.7353773584905661,
+      "macro_f1_all21": 0.7315261267811343,
+      "acc_det18": 0.7916208791208791,
+      "macro_f1_det18": 0.8055630240532662,
+      "per_class_acc": {
+        "Normal": 0.013541666666666667,
+        "IDV(1)": 0.98125,
+        "IDV(2)": 0.98125,
+        "IDV(3)": 0.37,
+        "IDV(4)": 0.9875,
+        "IDV(5)": 0.9775,
+        "IDV(6)": 0.9825,
+        "IDV(7)": 0.99,
+        "IDV(8)": 0.62875,
+        "IDV(9)": 0.28625,
+        "IDV(10)": 0.48375,
+        "IDV(11)": 0.93875,
+        "IDV(12)": 0.9575,
+        "IDV(13)": 0.29875,
+        "IDV(14)": 0.98875,
+        "IDV(15)": 0.52625,
+        "IDV(16)": 0.48875,
+        "IDV(17)": 0.96625,
+        "IDV(18)": 0.89,
+        "IDV(19)": 0.95375,
+        "IDV(20)": 0.89625
+      }
+    },
+    "abl_no_causal_ewma": {
+      "display": "Ablation (No-CausalEWMA)",
+      "acc_all21": 0.6882665094339623,
+      "macro_f1_all21": 0.6914150834956587,
+      "acc_det18": 0.7583104395604395,
+      "macro_f1_det18": 0.7784325949194516,
+      "per_class_acc": {
+        "Normal": 0.10208333333333333,
+        "IDV(1)": 0.9825,
+        "IDV(2)": 0.9825,
+        "IDV(3)": 0.285,
+        "IDV(4)": 0.9925,
+        "IDV(5)": 0.99125,
+        "IDV(6)": 0.99875,
+        "IDV(7)": 0.99875,
+        "IDV(8)": 0.59125,
+        "IDV(9)": 0.22125,
+        "IDV(10)": 0.5725,
+        "IDV(11)": 0.73375,
+        "IDV(12)": 0.7975,
+        "IDV(13)": 0.26875,
+        "IDV(14)": 0.9975,
+        "IDV(15)": 0.28375,
+        "IDV(16)": 0.41625,
+        "IDV(17)": 0.94375,
+        "IDV(18)": 0.87,
+        "IDV(19)": 0.87625,
+        "IDV(20)": 0.665
+      }
+    },
+    "abl_no_cva": {
+      "display": "Ablation (No-CVA)",
+      "acc_all21": 0.7412735849056604,
+      "macro_f1_all21": 0.7458334267392018,
+      "acc_det18": 0.8229395604395604,
+      "macro_f1_det18": 0.8451702228219364,
+      "per_class_acc": {
+        "Normal": 0.184375,
+        "IDV(1)": 0.975,
+        "IDV(2)": 0.97125,
+        "IDV(3)": 0.46375,
+        "IDV(4)": 0.97125,
+        "IDV(5)": 0.97375,
+        "IDV(6)": 0.98125,
+        "IDV(7)": 0.99125,
+        "IDV(8)": 0.85625,
+        "IDV(9)": 0.08875,
+        "IDV(10)": 0.5425,
+        "IDV(11)": 0.98,
+        "IDV(12)": 0.94875,
+        "IDV(13)": 0.32125,
+        "IDV(14)": 0.99,
+        "IDV(15)": 0.185,
+        "IDV(16)": 0.53125,
+        "IDV(17)": 0.9675,
+        "IDV(18)": 0.88625,
+        "IDV(19)": 0.98,
+        "IDV(20)": 0.88875
+      }
+    },
+    "bw_tep_prism": {
+      "display": "BW-TEP-PRISM",
+      "acc_all21": 0.758313679245283,
+      "macro_f1_all21": 0.758705170884374,
+      "acc_det18": 0.8163461538461538,
+      "macro_f1_det18": 0.8346241937101757,
+      "per_class_acc": {
+        "Normal": 0.019791666666666666,
+        "IDV(1)": 0.9775,
+        "IDV(2)": 0.9775,
+        "IDV(3)": 0.54875,
+        "IDV(4)": 0.97625,
+        "IDV(5)": 0.9775,
+        "IDV(6)": 0.9825,
+        "IDV(7)": 0.9925,
+        "IDV(8)": 0.825,
+        "IDV(9)": 0.195,
+        "IDV(10)": 0.555,
+        "IDV(11)": 0.98,
+        "IDV(12)": 0.94,
+        "IDV(13)": 0.35625,
+        "IDV(14)": 0.99125,
+        "IDV(15)": 0.475,
+        "IDV(16)": 0.5725,
+        "IDV(17)": 0.9675,
+        "IDV(18)": 0.88875,
+        "IDV(19)": 0.98125,
+        "IDV(20)": 0.8925
+      }
+    }
+  },
+  "paired_wilcoxon_detection": {
+    "pca_t2": {
+      "all20": {
+        "n": 20,
+        "wins": 16,
+        "ties": 2,
+        "losses": 2,
+        "mean_diff_pp": 22.562500000000004,
+        "wilcoxon_p": 0.0028393556287759393
+      },
+      "det17": {
+        "n": 17,
+        "wins": 15,
+        "ties": 2,
+        "losses": 0,
+        "mean_diff_pp": 26.014705882352946,
+        "wilcoxon_p": 0.0006483852534615971
+      }
+    },
+    "pca_spe": {
+      "all20": {
+        "n": 20,
+        "wins": 15,
+        "ties": 4,
+        "losses": 1,
+        "mean_diff_pp": 25.724999999999998,
+        "wilcoxon_p": 0.0005834189614642907
+      },
+      "det17": {
+        "n": 17,
+        "wins": 13,
+        "ties": 4,
+        "losses": 0,
+        "mean_diff_pp": 29.16911764705882,
+        "wilcoxon_p": 0.0014737808438751421
+      }
+    },
+    "dpca_comb": {
+      "all20": {
+        "n": 20,
+        "wins": 14,
+        "ties": 6,
+        "losses": 0,
+        "mean_diff_pp": 17.21875,
+        "wilcoxon_p": 0.0009534539159260612
+      },
+      "det17": {
+        "n": 17,
+        "wins": 13,
+        "ties": 4,
+        "losses": 0,
+        "mean_diff_pp": 19.16911764705882,
+        "wilcoxon_p": 0.0014249530063083948
+      }
+    },
+    "cva_comb": {
+      "all20": {
+        "n": 20,
+        "wins": 9,
+        "ties": 9,
+        "losses": 2,
+        "mean_diff_pp": 13.524999999999999,
+        "wilcoxon_p": 0.007645761692991623
+      },
+      "det17": {
+        "n": 17,
+        "wins": 8,
+        "ties": 7,
+        "losses": 2,
+        "mean_diff_pp": 14.919117647058822,
+        "wilcoxon_p": 0.012515318690073973
+      }
+    },
+    "lgb_static": {
+      "all20": {
+        "n": 20,
+        "wins": 18,
+        "ties": 2,
+        "losses": 0,
+        "mean_diff_pp": 38.337500000000006,
+        "wilcoxon_p": 0.00019643672621231134
+      },
+      "det17": {
+        "n": 17,
+        "wins": 17,
+        "ties": 0,
+        "losses": 0,
+        "mean_diff_pp": 44.08823529411765,
+        "wilcoxon_p": 1.52587890625e-05
+      }
+    },
+    "cb_static": {
+      "all20": {
+        "n": 20,
+        "wins": 18,
+        "ties": 0,
+        "losses": 2,
+        "mean_diff_pp": 21.525000000000002,
+        "wilcoxon_p": 4.76837158203125e-05
+      },
+      "det17": {
+        "n": 17,
+        "wins": 17,
+        "ties": 0,
+        "losses": 0,
+        "mean_diff_pp": 24.433823529411768,
+        "wilcoxon_p": 1.52587890625e-05
+      }
+    },
+    "causal_tcn_se": {
+      "all20": {
+        "n": 20,
+        "wins": 18,
+        "ties": 2,
+        "losses": 0,
+        "mean_diff_pp": 63.50625000000001,
+        "wilcoxon_p": 0.0001960933545337302
+      },
+      "det17": {
+        "n": 17,
+        "wins": 17,
+        "ties": 0,
+        "losses": 0,
+        "mean_diff_pp": 73.69117647058825,
+        "wilcoxon_p": 0.00029247830381213256
+      }
+    },
+    "abl_no_causal_ewma": {
+      "all20": {
+        "n": 20,
+        "wins": 11,
+        "ties": 9,
+        "losses": 0,
+        "mean_diff_pp": 16.75625,
+        "wilcoxon_p": 0.0033456181158508813
+      },
+      "det17": {
+        "n": 17,
+        "wins": 9,
+        "ties": 8,
+        "losses": 0,
+        "mean_diff_pp": 18.61029411764706,
+        "wilcoxon_p": 0.007685794055213263
+      }
+    },
+    "abl_no_cva": {
+      "all20": {
+        "n": 20,
+        "wins": 6,
+        "ties": 5,
+        "losses": 9,
+        "mean_diff_pp": -0.1187500000000001,
+        "wilcoxon_p": 0.5684973325528891
+      },
+      "det17": {
+        "n": 17,
+        "wins": 6,
+        "ties": 5,
+        "losses": 6,
+        "mean_diff_pp": 1.6323529411764706,
+        "wilcoxon_p": 0.47676672399858
+      }
+    }
+  },
+  "paired_wilcoxon_diagnosis": {
+    "lgb_static": {
+      "all20": {
+        "n": 20,
+        "wins": 16,
+        "ties": 0,
+        "losses": 4,
+        "mean_diff_pp": 10.806249999999999,
+        "wilcoxon_p": 0.000209808349609375
+      },
+      "det17": {
+        "n": 17,
+        "wins": 13,
+        "ties": 0,
+        "losses": 4,
+        "mean_diff_pp": 9.154411764705882,
+        "wilcoxon_p": 0.001678466796875
+      }
+    },
+    "cb_static": {
+      "all20": {
+        "n": 20,
+        "wins": 15,
+        "ties": 1,
+        "losses": 4,
+        "mean_diff_pp": 16.51875,
+        "wilcoxon_p": 0.0007230525973945708
+      },
+      "det17": {
+        "n": 17,
+        "wins": 13,
+        "ties": 1,
+        "losses": 3,
+        "mean_diff_pp": 15.352941176470589,
+        "wilcoxon_p": 0.001343698482947918
+      }
+    },
+    "causal_tcn_se": {
+      "all20": {
+        "n": 20,
+        "wins": 10,
+        "ties": 2,
+        "losses": 8,
+        "mean_diff_pp": 2.3937499999999994,
+        "wilcoxon_p": 0.36031009364557043
+      },
+      "det17": {
+        "n": 17,
+        "wins": 9,
+        "ties": 2,
+        "losses": 6,
+        "mean_diff_pp": 2.602941176470588,
+        "wilcoxon_p": 0.1817949213700082
+      }
+    },
+    "abl_no_causal_ewma": {
+      "all20": {
+        "n": 20,
+        "wins": 11,
+        "ties": 0,
+        "losses": 9,
+        "mean_diff_pp": 7.918749999999999,
+        "wilcoxon_p": 0.030350679270506366
+      },
+      "det17": {
+        "n": 17,
+        "wins": 9,
+        "ties": 0,
+        "losses": 8,
+        "mean_diff_pp": 6.7941176470588225,
+        "wilcoxon_p": 0.0551792771247106
+      }
+    },
+    "abl_no_cva": {
+      "all20": {
+        "n": 20,
+        "wins": 16,
+        "ties": 2,
+        "losses": 2,
+        "mean_diff_pp": 2.7937500000000015,
+        "wilcoxon_p": 0.007377629481299055
+      },
+      "det17": {
+        "n": 17,
+        "wins": 13,
+        "ties": 2,
+        "losses": 2,
+        "mean_diff_pp": 0.4558823529411785,
+        "wilcoxon_p": 0.040766169267861266
+      }
+    }
+  },
+  "mondrian_conformal_diagnosis": {
+    "bw_tep_prism": {
+      "cov90": {
+        "alpha": 0.1,
+        "marginal_coverage_all21": 0.8995872641509434,
+        "detectable18_mean_class_coverage": 0.9207175925925924,
+        "worst_detectable_class_coverage": 0.5416666666666666,
+        "mean_set_size": 2.1464033018867923,
+        "singleton_rate": 0.5727004716981132
+      },
+      "cov95": {
+        "alpha": 0.05,
+        "marginal_coverage_all21": 0.9307193396226415,
+        "detectable18_mean_class_coverage": 0.9489583333333333,
+        "worst_detectable_class_coverage": 0.7125,
+        "mean_set_size": 2.9747641509433964,
+        "singleton_rate": 0.47570754716981134
+      }
+    },
+    "abl_no_cva": {
+      "cov90": {
+        "alpha": 0.1,
+        "marginal_coverage_all21": 0.9235849056603773,
+        "detectable18_mean_class_coverage": 0.9484027777777777,
+        "worst_detectable_class_coverage": 0.60375,
+        "mean_set_size": 2.7454599056603772,
+        "singleton_rate": 0.5707547169811321
+      },
+      "cov95": {
+        "alpha": 0.05,
+        "marginal_coverage_all21": 0.9469339622641509,
+        "detectable18_mean_class_coverage": 0.9613657407407408,
+        "worst_detectable_class_coverage": 0.655,
+        "mean_set_size": 3.719811320754717,
+        "singleton_rate": 0.536438679245283
+      }
+    },
+    "abl_no_causal_ewma": {
+      "cov90": {
+        "alpha": 0.1,
+        "marginal_coverage_all21": 0.9435731132075472,
+        "detectable18_mean_class_coverage": 0.9620833333333333,
+        "worst_detectable_class_coverage": 0.86875,
+        "mean_set_size": 4.05689858490566,
+        "singleton_rate": 0.14121462264150944
+      },
+      "cov95": {
+        "alpha": 0.05,
+        "marginal_coverage_all21": 0.9713443396226416,
+        "detectable18_mean_class_coverage": 0.9799305555555556,
+        "worst_detectable_class_coverage": 0.92875,
+        "mean_set_size": 5.849115566037736,
+        "singleton_rate": 0.09722877358490566
+      }
+    },
+    "lgb_static": {
+      "cov90": {
+        "alpha": 0.1,
+        "marginal_coverage_all21": 0.9435141509433962,
+        "detectable18_mean_class_coverage": 0.9581828703703703,
+        "worst_detectable_class_coverage": 0.8760416666666667,
+        "mean_set_size": 4.729658018867925,
+        "singleton_rate": 0.3109669811320755
+      },
+      "cov95": {
+        "alpha": 0.05,
+        "marginal_coverage_all21": 0.9736438679245283,
+        "detectable18_mean_class_coverage": 0.9821064814814814,
+        "worst_detectable_class_coverage": 0.94625,
+        "mean_set_size": 6.8070165094339625,
+        "singleton_rate": 0.24015330188679246
+      }
+    },
+    "cb_static": {
+      "cov90": {
+        "alpha": 0.1,
+        "marginal_coverage_all21": 0.9303066037735849,
+        "detectable18_mean_class_coverage": 0.9381597222222222,
+        "worst_detectable_class_coverage": 0.6775,
+        "mean_set_size": 5.3034198113207545,
+        "singleton_rate": 0.04716981132075472
+      },
+      "cov95": {
+        "alpha": 0.05,
+        "marginal_coverage_all21": 0.9675117924528301,
+        "detectable18_mean_class_coverage": 0.975613425925926,
+        "worst_detectable_class_coverage": 0.8885416666666667,
+        "mean_set_size": 7.398290094339623,
+        "singleton_rate": 0.03920990566037736
+      }
+    }
+  }
+}

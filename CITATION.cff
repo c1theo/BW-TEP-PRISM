@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-TEP-PRISM, please cite this paper and repository."
+title: "BW-TEP-PRISM: Strictly Causal Canonical Variate State-Space, Multi-Scale EWMA/CUSUM Innovation Accumulators, Dilated Causal-TCN-SE, and Conformal Safety Interlocks on the Official Tennessee Eastman Process"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/c1theo/BW-TEP-PRISM
+url: https://bespokeworks.ai
